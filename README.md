@@ -58,7 +58,7 @@ flowchart LR
 | ☁️ **Cloud & Arquitetura** | Multi-cloud e híbrida, IaC (Terraform, Ansible), migração e modernização, IAM, KMS, WAF, Vault, FinOps |
 | 📈 **SRE & Confiabilidade** | SLIs, SLOs e error budgets, observabilidade ponta a ponta, gestão de incidentes, runbooks e post-mortems |
 | 🔄 **DevOps & GitOps** | Golden pipelines, Argo CD, Kustomize, Argo Rollouts, CI/CD em GitHub Actions, GitLab, Bitbucket e Azure DevOps |
-| 🧩 **Platform Engineering** | Governança de clusters Kubernetes, autoscaling com KEDA, golden paths, AIOps e eliminação de toil |
+| 🧩 **Platform Engineering** | Desenvolvimento de IDP (Internal Developer Platform) com Backstage, governança de clusters Kubernetes, autoscaling com KEDA, golden paths, AIOps e eliminação de toil |
 
 ---
 
