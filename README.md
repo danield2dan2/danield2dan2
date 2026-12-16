@@ -47,7 +47,7 @@ flowchart LR
 - 🔁 **GitOps-friendly**: toda mudança rastreável e reversível.
 - 🧾 **Blameless**: cada incidente gera aprendizado, não culpa.
 
-👉 Repositório: **[danield2dan2/openaiops](https://github.com/danield2dan2/openaiops)**
+👉 Repositório: **[danield2dan2/openaiops](https://github.com/danield2dan2/openaiops-chart)**
 
 ---
 
